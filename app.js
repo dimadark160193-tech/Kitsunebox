@@ -9,7 +9,7 @@ let currentReleaseIdx = 0;
 let currentEpisodeIdx = 0;
 let preferredSource = "kodik";
 
-const STORAGE_KEY = "fronda_studio_watch_progress_v1";
+const STORAGE_KEY = "kitsunebox_watch_progress_v1";
 const POST_PREVIEW_LIMIT = 260;
 const CATALOG_PAGE_STEP = 24;
 
