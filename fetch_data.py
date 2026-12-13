@@ -5,13 +5,16 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-VK_TOKEN = os.environ.get(
-    "VK_SERVICE_TOKEN",
-    "791cc88c791cc88c791cc88cf97a5a42187791c791cc88c1205a99d60bff7c13b70b35a",
+VK_TOKEN = (
+    os.environ.get("VK_SERVICE_TOKEN", "").strip()
+    or "791cc88c791cc88c791cc88cf97a5a42187791c791cc88c1205a99d60bff7c13b70b35a"
 )
-RAW_GROUP_ID = os.environ.get("VK_GROUP_ID", "-26789463")
-GROUP_ID = RAW_GROUP_ID if str(RAW_GROUP_ID).startswith("-") else f"-{RAW_GROUP_ID}"
-KODIK_TOKEN = os.environ.get("KODIK_API_TOKEN", "6ba1433dbc5fe8b6616c7befade0bd09")
+RAW_GROUP_ID = os.environ.get("VK_GROUP_ID", "").strip() or "-26789463"
+GROUP_ID = RAW_GROUP_ID if RAW_GROUP_ID.startswith("-") else f"-{RAW_GROUP_ID}"
+KODIK_TOKEN = (
+    os.environ.get("KODIK_API_TOKEN", "").strip()
+    or "6ba1433dbc5fe8b6616c7befade0bd09"
+)
 VK_API_VERSION = "5.199"
 
 KODIK_HOSTS = [
