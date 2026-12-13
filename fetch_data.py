@@ -61,6 +61,24 @@ def fetch_kodik_json(endpoint: str, params: dict) -> dict:
     raise RuntimeError(f"Не удалось подключиться к Kodik API: {last_error}")
 
 
+def resolve_translation_id(cfg: dict) -> int | None:
+    if cfg.get("translation_id"):
+        return int(cfg["translation_id"])
+
+    studio_name = (cfg.get("translation_name") or "").strip().lower()
+    if not studio_name:
+        return None
+
+    data = fetch_kodik_json("/translations/v2", {"token": KODIK_TOKEN})
+    for item in data.get("results", []):
+        title = (item.get("title") or "").strip().lower()
+        if title == studio_name or studio_name in title:
+            print(f"Найдена озвучка: {item.get('title')} (id={item['id']})")
+            return int(item["id"])
+
+    return 1215
+
+
 def extract_episode_number(text: str) -> int | None:
     patterns = [
         r"(?:серия|эпизод|ep|episode)\s*0*(\d+)",
@@ -283,7 +301,7 @@ def fetch_kodik_releases(vk_videos_pool: list) -> list:
     with open("config.json", "r", encoding="utf-8") as f:
         cfg = json.load(f)
 
-    translation_id = cfg.get("translation_id") or 1215
+    translation_id = resolve_translation_id(cfg)
     limit = min(int(cfg.get("limit", 100)), 100)
     fetch_all_pages = bool(cfg.get("fetch_all_pages", True))
     configured_titles = cfg.get("titles") or []
