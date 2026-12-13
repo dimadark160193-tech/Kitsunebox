@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-13T21:39:54.273545+03:00",
+  "updated_at": "2026-12-13T22:59:56.109981+03:00",
   "items": [
+    {
+      "id": "serial-80151",
+      "title": "Красная зона",
+      "orig_title": "Zona Merah",
+      "year": 2024,
+      "poster": "",
+      "translation": "Fronda Studio",
+      "status": "",
+      "status_label": "",
+      "age_rating": "",
+      "genres": [],
+      "description": "",
+      "episodes_total": 1,
+      "episodes_count": 1,
+      "episodes": [
+        {
+          "season": 1,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1703808/8965650fd6461ef79eba827825df2673/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-80025",
       "title": "С девяти до шести",
