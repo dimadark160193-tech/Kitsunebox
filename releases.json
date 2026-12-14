@@ -1,6 +1,112 @@
 {
-  "updated_at": "2026-12-14T12:18:14.220284+03:00",
+  "updated_at": "2026-12-14T14:30:36.880766+03:00",
   "items": [
+    {
+      "id": "serial-41553",
+      "title": "Саундтрек №1",
+      "orig_title": "Soundtrack #1",
+      "year": 2022,
+      "poster": "https://st.kp.yandex.net/images/film_big/4727358.jpg",
+      "translation": "Fronda Studio",
+      "status": "released",
+      "status_label": "Вышел",
+      "age_rating": "13+",
+      "genres": [
+        "мелодрама",
+        "музыка",
+        "романтика"
+      ],
+      "description": "Он — начинающий фотограф, тихий и скромный. Она зарабатывает тем, что пишет тексты к песням. Они дружат с самого детства, более 20 лет, и внезапно обстоятельства складываются так, что им приходится поселиться под одной крышей.",
+      "episodes_total": 4,
+      "episodes_count": 5,
+      "episodes": [
+        {
+          "season": 1,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/977028/27ee5f00ff2c1a11252823c0a22600e3/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/983826/9907dfea0a4412a9de34351298919a5a/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/987257/ad8c1db364e7fba23278e890da65ea05/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/988794/941d2efb44b57de1dd1c63baf3ac310e/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 5,
+          "label": "5 серия",
+          "kodik": "https://kodikplayer.com/seria/1703969/79703509005ecf69e720f2d517196db4/720p",
+          "vk": ""
+        }
+      ]
+    },
+    {
+      "id": "serial-80079",
+      "title": "Священная драгоценность",
+      "orig_title": "Sinui Guseul",
+      "year": 2026,
+      "poster": "https://i.mydramalist.com/nKxdK4_4f.jpg",
+      "translation": "Fronda Studio",
+      "status": "ongoing",
+      "status_label": "Онгоинг",
+      "age_rating": "",
+      "genres": [
+        "боевик",
+        "история",
+        "романтика",
+        "драма"
+      ],
+      "description": "",
+      "episodes_total": 14,
+      "episodes_count": 4,
+      "episodes": [
+        {
+          "season": 1,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1701641/3946695276c18900c45ea6c159dc7f4c/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/1702142/1c3de962dad2036e2d030816dc5f1ce9/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/1703970/e9288d084d0058144fd2cfd03d1b1fc0/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/1703971/e5ff3f12acdcd57b82f42003a55cb54d/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-80151",
       "title": "Красная зона",
@@ -272,42 +378,6 @@
           "label": "8 серия",
           "kodik": "https://kodikplayer.com/seria/1702583/2ca18f6b489016caae1f77c4a02bf603/720p",
           "vk": "https://vk.com/video_ext.php?oid=-26789463&id=456240505&hash=2c23879e707e880ae5&hd=2"
-        }
-      ]
-    },
-    {
-      "id": "serial-80079",
-      "title": "Священная драгоценность",
-      "orig_title": "Sinui Guseul",
-      "year": 2026,
-      "poster": "https://i.mydramalist.com/nKxdK4_4f.jpg",
-      "translation": "Fronda Studio",
-      "status": "ongoing",
-      "status_label": "Онгоинг",
-      "age_rating": "",
-      "genres": [
-        "боевик",
-        "история",
-        "романтика",
-        "драма"
-      ],
-      "description": "",
-      "episodes_total": 14,
-      "episodes_count": 2,
-      "episodes": [
-        {
-          "season": 1,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/1701641/3946695276c18900c45ea6c159dc7f4c/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 2,
-          "label": "2 серия",
-          "kodik": "https://kodikplayer.com/seria/1702142/1c3de962dad2036e2d030816dc5f1ce9/720p",
-          "vk": ""
         }
       ]
     },
@@ -26361,55 +26431,6 @@
           "episode": 1,
           "label": "Смотреть",
           "kodik": "https://kodikplayer.com/video/85566/9bbd0cd1944c45e89323831e56479c5c/720p",
-          "vk": ""
-        }
-      ]
-    },
-    {
-      "id": "serial-41553",
-      "title": "Саундтрек №1",
-      "orig_title": "Soundtrack #1",
-      "year": 2022,
-      "poster": "https://st.kp.yandex.net/images/film_big/4727358.jpg",
-      "translation": "Fronda Studio",
-      "status": "released",
-      "status_label": "Вышел",
-      "age_rating": "13+",
-      "genres": [
-        "мелодрама",
-        "музыка",
-        "романтика"
-      ],
-      "description": "Он — начинающий фотограф, тихий и скромный. Она зарабатывает тем, что пишет тексты к песням. Они дружат с самого детства, более 20 лет, и внезапно обстоятельства складываются так, что им приходится поселиться под одной крышей.",
-      "episodes_total": 4,
-      "episodes_count": 4,
-      "episodes": [
-        {
-          "season": 1,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/977028/27ee5f00ff2c1a11252823c0a22600e3/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 2,
-          "label": "2 серия",
-          "kodik": "https://kodikplayer.com/seria/983826/9907dfea0a4412a9de34351298919a5a/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 3,
-          "label": "3 серия",
-          "kodik": "https://kodikplayer.com/seria/987257/ad8c1db364e7fba23278e890da65ea05/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 4,
-          "label": "4 серия",
-          "kodik": "https://kodikplayer.com/seria/988794/941d2efb44b57de1dd1c63baf3ac310e/720p",
           "vk": ""
         }
       ]
