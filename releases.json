@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:21:51.159165+03:00",
+  "updated_at": "2026-12-15T10:13:43.417358+03:00",
   "items": [
     {
       "id": "serial-41553",
@@ -474,8 +474,8 @@
       "year": 2026,
       "poster": "https://st.kp.yandex.net/images/film_big/12557306.jpg",
       "translation": "Fronda Studio",
-      "status": "ongoing",
-      "status_label": "Онгоинг",
+      "status": "released",
+      "status_label": "Вышел",
       "age_rating": "",
       "genres": [
         "детектив",
