@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:00:22.288755+03:00",
+  "updated_at": "2026-12-16T08:53:46.692804+03:00",
   "items": [
     {
       "id": "serial-79363",
@@ -870,8 +870,8 @@
       "year": 2026,
       "poster": "https://i.mydramalist.com/NRd56A_4f.jpg",
       "translation": "Fronda Studio",
-      "status": "ongoing",
-      "status_label": "Онгоинг",
+      "status": "released",
+      "status_label": "Вышел",
       "age_rating": "15+",
       "genres": [
         "музыка",
