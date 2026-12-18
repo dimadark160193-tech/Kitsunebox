@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:42:07.784173+03:00",
+  "updated_at": "2026-12-18T18:24:38.656130+03:00",
   "items": [
     {
       "id": "serial-79363",
@@ -12522,8 +12522,8 @@
       "year": 2023,
       "poster": "https://st.kp.yandex.net/images/film_big/5354401.jpg",
       "translation": "Fronda Studio",
-      "status": "ongoing",
-      "status_label": "Онгоинг",
+      "status": "released",
+      "status_label": "Вышел",
       "age_rating": "12+",
       "genres": [
         "Детское",
