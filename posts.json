@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:31:49.607200+03:00",
+  "updated_at": "2026-12-18T21:15:19.691032+03:00",
   "group_id": 26789463,
   "group_url": "https://vk.com/club26789463",
   "items": [
@@ -13,6 +13,17 @@
       ],
       "video_embed": "",
       "url": "https://vk.com/wall-26789463_3944"
+    },
+    {
+      "id": 3945,
+      "date": "18.12.2026 21:15",
+      "text": "",
+      "image": "https://sun9-85.userapi.com/impg/TqhtU07GtAfCLO_oa7UXJ7WbcqOtJLUQFPynyQ/gHiCUtFr57w.jpg?size=1080x1920&quality=95&sign=4f5b597c0b765a98883941aa567c0165&c_uniq_tag=HUUz4sClDo-un9OBCmaVAJlaD_wUkHPCAoZqPqw1GAs&type=video_thumb",
+      "images": [
+        "https://sun9-85.userapi.com/impg/TqhtU07GtAfCLO_oa7UXJ7WbcqOtJLUQFPynyQ/gHiCUtFr57w.jpg?size=1080x1920&quality=95&sign=4f5b597c0b765a98883941aa567c0165&c_uniq_tag=HUUz4sClDo-un9OBCmaVAJlaD_wUkHPCAoZqPqw1GAs&type=video_thumb"
+      ],
+      "video_embed": "https://vk.com/video_ext.php?oid=-26789463&id=456240527&hd=2",
+      "url": "https://vk.com/wall-26789463_3945"
     },
     {
       "id": 3943,
@@ -123,17 +134,6 @@
       ],
       "video_embed": "",
       "url": "https://vk.com/wall-26789463_3927"
-    },
-    {
-      "id": 3926,
-      "date": "16.12.2026 17:00",
-      "text": "🔥 Digimon Story Time Stranger получит большое дополнение в 2027 году\n\nСтудия выпустила сюжетный трейлер к дополнению A Hero's Eternal Legacy для игры Digimon Story Time Stranger. В ролике показали первые детали новой истории.\n\nВыход контента запланирован на 2027 год. Это масштабное расширение, которое продолжит приключения главных героев.\n\nИгроков ждут более пятидесяти новых Дигимонов и трёхлетний скачок во времени. Сюжет перенесёт нас на три года вперёд относительно основной игры.\n\n#аниме@kitsunebox #KitsuneBox #озвучка #новости",
-      "image": "https://iv.okcdn.ru/getVideoPreview?id=20982874180249&idx=1&type=39&tkn=mW6FLLOa4YILlpnXrLVzFspuCXQ&fn=vid_w&scl=4",
-      "images": [
-        "https://iv.okcdn.ru/getVideoPreview?id=20982874180249&idx=1&type=39&tkn=mW6FLLOa4YILlpnXrLVzFspuCXQ&fn=vid_w&scl=4"
-      ],
-      "video_embed": "https://vk.com/video_ext.php?oid=-26789463&id=456240525&hash=f7fd71bf28cb8cb06b&hd=2",
-      "url": "https://vk.com/wall-26789463_3926"
     }
   ]
 }
