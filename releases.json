@@ -1,6 +1,77 @@
 {
-  "updated_at": "2026-12-20T10:57:58.515043+03:00",
+  "updated_at": "2026-12-20T11:42:25.806881+03:00",
   "items": [
+    {
+      "id": "serial-79088",
+      "title": "Коллекционер ужасов",
+      "orig_title": "Kyoufu Collector",
+      "year": 2026,
+      "poster": "https://shikimori.io/uploads/poster/animes/63053/9443b6fc55e5c159d9bd9dcfcbfa1afb.jpeg",
+      "translation": "Fronda Studio",
+      "status": "ongoing",
+      "status_label": "Онгоинг",
+      "age_rating": "16+",
+      "genres": [
+        "Детское",
+        "Сверхъестественное",
+        "Тайна",
+        "Ужасы"
+      ],
+      "description": "Интернет пестрит крипипастами, свидетельствами о загадочных существах, историями о паранормальной активности и рассказами о таинственных исчезновениях. По большей части это лишь слухи и розыгрыши, придуманные троллями ради развлечения. Но некоторым несчастным приходится на собственном опыте убедиться, что часть этих легенд — чистая правда. Судьба многих из них предрешена, но у иных есть шанс всё изменить — если они повстречают на своём пути мальчика в красном капюшоне. Он скитается из города в город, появляясь именно там, где творится что-то странное. Кто он: луч света во тьме или живое доказательство того, что монстры существуют на самом деле?..",
+      "episodes_total": 12,
+      "episodes_count": 7,
+      "episodes": [
+        {
+          "season": 1,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1679122/dd3da5aab8d733c7c7ff524775b06d0f/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/1681588/f80905f5c6409aeaca17272114b42157/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/1683875/0f4a309c8313883eaa95911b6f0166ad/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/1690634/d1a76b317db8ad70d07f2f17e66f0267/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 6,
+          "label": "6 серия",
+          "kodik": "https://kodikplayer.com/seria/1696061/40ac4ac003db74c6d3f42d2a1099505d/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 7,
+          "label": "7 серия",
+          "kodik": "https://kodikplayer.com/seria/1701825/698e6e508a0bc65e32bcc2a65895a6d8/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 8,
+          "label": "8 серия",
+          "kodik": "https://kodikplayer.com/seria/1706299/92b35a0edc5709ab331b375b40bad70a/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-79363",
       "title": "Токийские мстители [ТВ-4]",
@@ -549,70 +620,6 @@
           "episode": 8,
           "label": "8 серия",
           "kodik": "https://kodikplayer.com/seria/1701878/52b58b3e3e5efc234afc0b7a2d65b148/720p",
-          "vk": ""
-        }
-      ]
-    },
-    {
-      "id": "serial-79088",
-      "title": "Коллекционер ужасов",
-      "orig_title": "Kyoufu Collector",
-      "year": 2026,
-      "poster": "https://shikimori.io/uploads/poster/animes/63053/9443b6fc55e5c159d9bd9dcfcbfa1afb.jpeg",
-      "translation": "Fronda Studio",
-      "status": "ongoing",
-      "status_label": "Онгоинг",
-      "age_rating": "16+",
-      "genres": [
-        "Детское",
-        "Сверхъестественное",
-        "Тайна",
-        "Ужасы"
-      ],
-      "description": "Интернет пестрит крипипастами, свидетельствами о загадочных существах, историями о паранормальной активности и рассказами о таинственных исчезновениях. По большей части это лишь слухи и розыгрыши, придуманные троллями ради развлечения. Но некоторым несчастным приходится на собственном опыте убедиться, что часть этих легенд — чистая правда. Судьба многих из них предрешена, но у иных есть шанс всё изменить — если они повстречают на своём пути мальчика в красном капюшоне. Он скитается из города в город, появляясь именно там, где творится что-то странное. Кто он: луч света во тьме или живое доказательство того, что монстры существуют на самом деле?..",
-      "episodes_total": 12,
-      "episodes_count": 6,
-      "episodes": [
-        {
-          "season": 1,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/1679122/dd3da5aab8d733c7c7ff524775b06d0f/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 2,
-          "label": "2 серия",
-          "kodik": "https://kodikplayer.com/seria/1681588/f80905f5c6409aeaca17272114b42157/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 3,
-          "label": "3 серия",
-          "kodik": "https://kodikplayer.com/seria/1683875/0f4a309c8313883eaa95911b6f0166ad/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 4,
-          "label": "4 серия",
-          "kodik": "https://kodikplayer.com/seria/1690634/d1a76b317db8ad70d07f2f17e66f0267/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 6,
-          "label": "6 серия",
-          "kodik": "https://kodikplayer.com/seria/1696061/40ac4ac003db74c6d3f42d2a1099505d/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 7,
-          "label": "7 серия",
-          "kodik": "https://kodikplayer.com/seria/1701825/698e6e508a0bc65e32bcc2a65895a6d8/720p",
           "vk": ""
         }
       ]
