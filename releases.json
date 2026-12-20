@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:45:00.758400+03:00",
+  "updated_at": "2026-12-20T04:34:28.538042+03:00",
   "items": [
     {
       "id": "serial-79363",
@@ -330,8 +330,8 @@
       "year": 2026,
       "poster": "https://st.kp.yandex.net/images/film_big/7446914.jpg",
       "translation": "Fronda Studio",
-      "status": "ongoing",
-      "status_label": "Онгоинг",
+      "status": "released",
+      "status_label": "Вышел",
       "age_rating": "16+",
       "genres": [
         "Боевые искусства",
