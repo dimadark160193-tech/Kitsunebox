@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-22T00:57:00.293980+03:00",
+  "updated_at": "2026-12-22T01:38:17.603952+03:00",
   "items": [
+    {
+      "id": "serial-80025",
+      "title": "С девяти до шести",
+      "orig_title": "Nine to Sikseu",
+      "year": 2026,
+      "poster": "https://i.mydramalist.com/VBXpEO_4f.jpg",
+      "translation": "Fronda Studio",
+      "status": "ongoing",
+      "status_label": "Онгоинг",
+      "age_rating": "15+",
+      "genres": [
+        "комедия",
+        "романтика",
+        "драма"
+      ],
+      "description": "",
+      "episodes_total": 12,
+      "episodes_count": 6,
+      "episodes": [
+        {
+          "season": 1,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1700363/8d2f5b82668fbbe481295dc2370784e4/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/1701645/922d8836c32382915cfeef741819e2d2/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/1703406/d81ebead75b7297e10a8735332683427/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/1703437/cf6acb15dd816e470ced7570eef0b4d2/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 5,
+          "label": "5 серия",
+          "kodik": "https://kodikplayer.com/seria/1707202/47011e834bf3a900a113fe9aefcec89c/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 6,
+          "label": "6 серия",
+          "kodik": "https://kodikplayer.com/seria/1707203/6da140b2fdddb5d7aa2111e64b9a6891/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-79001",
       "title": "Игра в похищение",
@@ -382,55 +445,6 @@
       ]
     },
     {
-      "id": "serial-80025",
-      "title": "С девяти до шести",
-      "orig_title": "Nine to Sikseu",
-      "year": 2026,
-      "poster": "https://i.mydramalist.com/VBXpEO_4f.jpg",
-      "translation": "Fronda Studio",
-      "status": "ongoing",
-      "status_label": "Онгоинг",
-      "age_rating": "15+",
-      "genres": [
-        "комедия",
-        "романтика",
-        "драма"
-      ],
-      "description": "",
-      "episodes_total": 12,
-      "episodes_count": 4,
-      "episodes": [
-        {
-          "season": 1,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/1700363/8d2f5b82668fbbe481295dc2370784e4/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 2,
-          "label": "2 серия",
-          "kodik": "https://kodikplayer.com/seria/1701645/922d8836c32382915cfeef741819e2d2/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 3,
-          "label": "3 серия",
-          "kodik": "https://kodikplayer.com/seria/1703406/d81ebead75b7297e10a8735332683427/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 4,
-          "label": "4 серия",
-          "kodik": "https://kodikplayer.com/seria/1703437/cf6acb15dd816e470ced7570eef0b4d2/720p",
-          "vk": ""
-        }
-      ]
-    },
-    {
       "id": "serial-80063",
       "title": "Ночь дурака",
       "orig_title": "Fool Night",
@@ -448,7 +462,7 @@
       ],
       "description": "В будущем Земля погружена в вечную тьму: плотные облака скрыли солнце, растения погибли, а кислород стал роскошью. Чтобы выжить, человечество создало технологию флороморфоза — процедуру, превращающую людей в способные производить кислород растения всего за два года. Тем, кто проходит её, государство выплачивает десять миллионов иен.\r\nДля одних это спасение, для других — отказ от человеческой жизни. Тосиро Камия — бедный юноша, бросивший школу и работающий на заводе за гроши. Отчаянно пытаясь помочь больной матери, он решается пройти трансфлорацию ради денег, но неожиданно обретает способность слышать голоса тех, кто уже стал растением.\r\nТеперь ему предстоит сделать выбор: бороться за человеческую жизнь в умирающем мире или принять новую судьбу.",
       "episodes_total": 12,
-      "episodes_count": 4,
+      "episodes_count": 7,
       "episodes": [
         {
           "season": 1,
@@ -476,6 +490,27 @@
           "episode": 4,
           "label": "4 серия",
           "kodik": "https://kodikplayer.com/seria/1703182/22428334abf3601a779fd5903baf945d/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 5,
+          "label": "5 серия",
+          "kodik": "https://kodikplayer.com/seria/1707265/4289ea3a24b9f8732b5d7433d2040003/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 6,
+          "label": "6 серия",
+          "kodik": "https://kodikplayer.com/seria/1707266/0b20213f8f2b248a2ba33371fd1f9e7e/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 7,
+          "label": "7 серия",
+          "kodik": "https://kodikplayer.com/seria/1707267/29bce5df96f806d04633b3c5b75fa037/720p",
           "vk": ""
         }
       ]
