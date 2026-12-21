@@ -1,6 +1,92 @@
 {
-  "updated_at": "2026-12-21T18:29:31.116682+03:00",
+  "updated_at": "2026-12-21T19:21:41.139887+03:00",
   "items": [
+    {
+      "id": "serial-79001",
+      "title": "Игра в похищение",
+      "orig_title": "Kiddonappu Gemu",
+      "year": 2026,
+      "poster": "https://st.kp.yandex.net/images/film_big/12557306.jpg",
+      "translation": "Fronda Studio",
+      "status": "released",
+      "status_label": "Вышел",
+      "age_rating": "",
+      "genres": [
+        "детектив",
+        "криминал",
+        "триллер",
+        "боевик",
+        "драма"
+      ],
+      "description": "В нескольких городах — Токио, Сеуле, Тайбэе, Сингапуре, Бангкоке, Маниле и Нахе — одновременно происходят похищения людей. Семьям жертв приходят письма, в которых сообщается, что спасти можно только одного человека. Люди из разных стран, разных религий и национальностей вступают в опасную игру с похитителями.",
+      "episodes_total": 11,
+      "episodes_count": 9,
+      "episodes": [
+        {
+          "season": 1,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1678097/8faca09819304831c923b90282d4b0d4/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/1681175/48bebb1eb5e6daed17a3d2acd12982c0/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/1687586/643588800c0db49e82429d890c3565c8/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/1691958/61991dd1e1a8232ec85a357ce2295ee5/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 5,
+          "label": "5 серия",
+          "kodik": "https://kodikplayer.com/seria/1694289/a5b8b5e835aad6d2b77857c7b6a4653b/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 6,
+          "label": "6 серия",
+          "kodik": "https://kodikplayer.com/seria/1696549/a1fc6319e9f636353be8bd69e28f8bd2/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 7,
+          "label": "7 серия",
+          "kodik": "https://kodikplayer.com/seria/1700899/8bc45f747b72f0934c272eed32ca44c6/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 8,
+          "label": "8 серия",
+          "kodik": "https://kodikplayer.com/seria/1701878/52b58b3e3e5efc234afc0b7a2d65b148/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 9,
+          "label": "9 серия",
+          "kodik": "https://kodikplayer.com/seria/1707094/cd0ce3ed7024fb05870a6e4a2d8e90a3/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-79088",
       "title": "Коллекционер ужасов",
@@ -542,85 +628,6 @@
           "label": "8 серия",
           "kodik": "https://kodikplayer.com/seria/1702583/2ca18f6b489016caae1f77c4a02bf603/720p",
           "vk": "https://vk.com/video_ext.php?oid=-26789463&id=456240505&hash=2c23879e707e880ae5&hd=2"
-        }
-      ]
-    },
-    {
-      "id": "serial-79001",
-      "title": "Игра в похищение",
-      "orig_title": "Kiddonappu Gemu",
-      "year": 2026,
-      "poster": "https://st.kp.yandex.net/images/film_big/12557306.jpg",
-      "translation": "Fronda Studio",
-      "status": "released",
-      "status_label": "Вышел",
-      "age_rating": "",
-      "genres": [
-        "детектив",
-        "криминал",
-        "триллер",
-        "боевик",
-        "драма"
-      ],
-      "description": "В нескольких городах — Токио, Сеуле, Тайбэе, Сингапуре, Бангкоке, Маниле и Нахе — одновременно происходят похищения людей. Семьям жертв приходят письма, в которых сообщается, что спасти можно только одного человека. Люди из разных стран, разных религий и национальностей вступают в опасную игру с похитителями.",
-      "episodes_total": 11,
-      "episodes_count": 8,
-      "episodes": [
-        {
-          "season": 1,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/1678097/8faca09819304831c923b90282d4b0d4/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 2,
-          "label": "2 серия",
-          "kodik": "https://kodikplayer.com/seria/1681175/48bebb1eb5e6daed17a3d2acd12982c0/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 3,
-          "label": "3 серия",
-          "kodik": "https://kodikplayer.com/seria/1687586/643588800c0db49e82429d890c3565c8/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 4,
-          "label": "4 серия",
-          "kodik": "https://kodikplayer.com/seria/1691958/61991dd1e1a8232ec85a357ce2295ee5/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 5,
-          "label": "5 серия",
-          "kodik": "https://kodikplayer.com/seria/1694289/a5b8b5e835aad6d2b77857c7b6a4653b/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 6,
-          "label": "6 серия",
-          "kodik": "https://kodikplayer.com/seria/1696549/a1fc6319e9f636353be8bd69e28f8bd2/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 7,
-          "label": "7 серия",
-          "kodik": "https://kodikplayer.com/seria/1700899/8bc45f747b72f0934c272eed32ca44c6/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 8,
-          "label": "8 серия",
-          "kodik": "https://kodikplayer.com/seria/1701878/52b58b3e3e5efc234afc0b7a2d65b148/720p",
-          "vk": ""
         }
       ]
     },
