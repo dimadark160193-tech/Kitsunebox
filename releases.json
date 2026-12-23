@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-23T16:33:56.309934+03:00",
+  "updated_at": "2026-12-23T17:33:53.264880+03:00",
   "items": [
+    {
+      "id": "serial-80079",
+      "title": "Священная драгоценность",
+      "orig_title": "Sinui Guseul",
+      "year": 2026,
+      "poster": "https://i.mydramalist.com/nKxdK4_4f.jpg",
+      "translation": "Fronda Studio",
+      "status": "ongoing",
+      "status_label": "Онгоинг",
+      "age_rating": "",
+      "genres": [
+        "боевик",
+        "история",
+        "романтика",
+        "драма"
+      ],
+      "description": "",
+      "episodes_total": 14,
+      "episodes_count": 5,
+      "episodes": [
+        {
+          "season": 1,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1701641/3946695276c18900c45ea6c159dc7f4c/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/1702142/1c3de962dad2036e2d030816dc5f1ce9/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/1703970/e9288d084d0058144fd2cfd03d1b1fc0/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/1703971/e5ff3f12acdcd57b82f42003a55cb54d/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 5,
+          "label": "5 серия",
+          "kodik": "https://kodikplayer.com/seria/1708027/c20f7228567a3b6c2412d349eecbbf29/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-79363",
       "title": "Токийские мстители [ТВ-4]",
@@ -444,56 +501,6 @@
           "episode": 5,
           "label": "5 серия",
           "kodik": "https://kodikplayer.com/seria/1703969/79703509005ecf69e720f2d517196db4/720p",
-          "vk": ""
-        }
-      ]
-    },
-    {
-      "id": "serial-80079",
-      "title": "Священная драгоценность",
-      "orig_title": "Sinui Guseul",
-      "year": 2026,
-      "poster": "https://i.mydramalist.com/nKxdK4_4f.jpg",
-      "translation": "Fronda Studio",
-      "status": "ongoing",
-      "status_label": "Онгоинг",
-      "age_rating": "",
-      "genres": [
-        "боевик",
-        "история",
-        "романтика",
-        "драма"
-      ],
-      "description": "",
-      "episodes_total": 14,
-      "episodes_count": 4,
-      "episodes": [
-        {
-          "season": 1,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/1701641/3946695276c18900c45ea6c159dc7f4c/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 2,
-          "label": "2 серия",
-          "kodik": "https://kodikplayer.com/seria/1702142/1c3de962dad2036e2d030816dc5f1ce9/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 3,
-          "label": "3 серия",
-          "kodik": "https://kodikplayer.com/seria/1703970/e9288d084d0058144fd2cfd03d1b1fc0/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 4,
-          "label": "4 серия",
-          "kodik": "https://kodikplayer.com/seria/1703971/e5ff3f12acdcd57b82f42003a55cb54d/720p",
           "vk": ""
         }
       ]
