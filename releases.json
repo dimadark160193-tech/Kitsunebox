@@ -1,6 +1,88 @@
 {
-  "updated_at": "2026-12-24T09:33:29.439475+03:00",
+  "updated_at": "2026-12-24T10:51:12.616630+03:00",
   "items": [
+    {
+      "id": "serial-79158",
+      "title": "Ранма 1/2 (2024, третий сезон)",
+      "orig_title": "Ranma ½ (2024) 3",
+      "year": 2026,
+      "poster": "https://st.kp.yandex.net/images/film_big/7446914.jpg",
+      "translation": "Fronda Studio",
+      "status": "released",
+      "status_label": "Вышел",
+      "age_rating": "16+",
+      "genres": [
+        "Боевые искусства",
+        "Комедия",
+        "Магическая смена пола",
+        "Романтика",
+        "Сёнен",
+        "Школа",
+        "Экшен",
+        "Этти"
+      ],
+      "description": "Третий сезон «Ранма Саотомэ 1/2» (2024).",
+      "episodes_total": 12,
+      "episodes_count": 8,
+      "episodes": [
+        {
+          "season": 3,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1680361/31a01b38e429adf1a5ccd5fe498d096e/720p",
+          "vk": ""
+        },
+        {
+          "season": 3,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/1680365/d72aadedae30d22a63a8e5c237205ed4/720p",
+          "vk": ""
+        },
+        {
+          "season": 3,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/1688546/2d18a5349b5b2ea2f67c0aa01f7b40e4/720p",
+          "vk": ""
+        },
+        {
+          "season": 3,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/1688547/849e75d3dc4a06e33b6f6f4fe94fd8a5/720p",
+          "vk": ""
+        },
+        {
+          "season": 3,
+          "episode": 5,
+          "label": "5 серия",
+          "kodik": "https://kodikplayer.com/seria/1693832/980795f52d58f337bde814fc43212193/720p",
+          "vk": ""
+        },
+        {
+          "season": 3,
+          "episode": 6,
+          "label": "6 серия",
+          "kodik": "https://kodikplayer.com/seria/1703130/947bd94c4222a65a9a8dd787d916f6cf/720p",
+          "vk": ""
+        },
+        {
+          "season": 3,
+          "episode": 7,
+          "label": "7 серия",
+          "kodik": "https://kodikplayer.com/seria/1703131/94c0b466f65d1b93b371ba0e6b3cc230/720p",
+          "vk": ""
+        },
+        {
+          "season": 3,
+          "episode": 8,
+          "label": "8 серия",
+          "kodik": "https://kodikplayer.com/seria/1708377/f6be22daf255c88e533c2ca6198bc650/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-80151",
       "title": "Красная зона",
@@ -532,81 +614,6 @@
           "episode": 5,
           "label": "5 серия",
           "kodik": "https://kodikplayer.com/seria/1703969/79703509005ecf69e720f2d517196db4/720p",
-          "vk": ""
-        }
-      ]
-    },
-    {
-      "id": "serial-79158",
-      "title": "Ранма 1/2 (2024, третий сезон)",
-      "orig_title": "Ranma ½ (2024) 3",
-      "year": 2026,
-      "poster": "https://st.kp.yandex.net/images/film_big/7446914.jpg",
-      "translation": "Fronda Studio",
-      "status": "released",
-      "status_label": "Вышел",
-      "age_rating": "16+",
-      "genres": [
-        "Боевые искусства",
-        "Комедия",
-        "Магическая смена пола",
-        "Романтика",
-        "Сёнен",
-        "Школа",
-        "Экшен",
-        "Этти"
-      ],
-      "description": "Третий сезон «Ранма Саотомэ 1/2» (2024).",
-      "episodes_total": 12,
-      "episodes_count": 7,
-      "episodes": [
-        {
-          "season": 3,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/1680361/31a01b38e429adf1a5ccd5fe498d096e/720p",
-          "vk": ""
-        },
-        {
-          "season": 3,
-          "episode": 2,
-          "label": "2 серия",
-          "kodik": "https://kodikplayer.com/seria/1680365/d72aadedae30d22a63a8e5c237205ed4/720p",
-          "vk": ""
-        },
-        {
-          "season": 3,
-          "episode": 3,
-          "label": "3 серия",
-          "kodik": "https://kodikplayer.com/seria/1688546/2d18a5349b5b2ea2f67c0aa01f7b40e4/720p",
-          "vk": ""
-        },
-        {
-          "season": 3,
-          "episode": 4,
-          "label": "4 серия",
-          "kodik": "https://kodikplayer.com/seria/1688547/849e75d3dc4a06e33b6f6f4fe94fd8a5/720p",
-          "vk": ""
-        },
-        {
-          "season": 3,
-          "episode": 5,
-          "label": "5 серия",
-          "kodik": "https://kodikplayer.com/seria/1693832/980795f52d58f337bde814fc43212193/720p",
-          "vk": ""
-        },
-        {
-          "season": 3,
-          "episode": 6,
-          "label": "6 серия",
-          "kodik": "https://kodikplayer.com/seria/1703130/947bd94c4222a65a9a8dd787d916f6cf/720p",
-          "vk": ""
-        },
-        {
-          "season": 3,
-          "episode": 7,
-          "label": "7 серия",
-          "kodik": "https://kodikplayer.com/seria/1703131/94c0b466f65d1b93b371ba0e6b3cc230/720p",
           "vk": ""
         }
       ]
@@ -1658,7 +1665,7 @@
           "episode": 5,
           "label": "5 серия",
           "kodik": "https://kodikplayer.com/seria/1689378/1932916fdacee872292498818c7bdb43/720p",
-          "vk": "https://vk.com/video_ext.php?oid=-26789463&id=456240461&hash=eecc88ec9898558c38&hd=2"
+          "vk": ""
         },
         {
           "season": 1,
