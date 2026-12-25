@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-25T23:51:20.761311+03:00",
+  "updated_at": "2026-12-26T00:32:40.025200+03:00",
   "items": [
+    {
+      "id": "serial-79016",
+      "title": "Свадьба светлячков",
+      "orig_title": "Hotaru no Yomeiri",
+      "year": 2026,
+      "poster": "https://shikimori.io/uploads/poster/animes/63293/b1ffeda77b1b4404e25ca9598e223fd7.jpeg",
+      "translation": "Fronda Studio",
+      "status": "released",
+      "status_label": "Вышел",
+      "age_rating": "18+",
+      "genres": [
+        "Исторический",
+        "Романтика"
+      ],
+      "description": "Эпоха Мэйдзи. Хотя юная Сатоко Киригая обладает и богатством, и прекрасной внешностью, это не имеет большого значения, ведь у неё серьёзные проблемы со здоровьем. Понимая, что дни её сочтены, Сатоко лишь жаждет успеть отблагодарить отца за его доброту. А единственный доступный ей способ — это как можно скорее найти достойного жениха, которым отец будет доволен. Симпэй Гото, которого Сатоко встретила в непредвиденных обстоятельствах, не просто далёк от совершенства, он безродный наёмный убийца, не обладающий ничем, кроме животных инстинктов и умения нести смерть. Но только он может помочь Сатоко, оказавшейся в беде. Не видя иного способа заручиться его поддержкой, Сатоко предлагает стать его женой.",
+      "episodes_total": 12,
+      "episodes_count": 10,
+      "episodes": [
+        {
+          "season": 1,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1678199/7b01404a32ba7b5b2d61d5be435a2b4f/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/1680750/60d2f6576024ae246e7238e438223d06/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/1683518/691e4e69ffb91b9754d8e56328158a06/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/1688170/e1ce02eb3a83255273e71c3344b1ef33/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 5,
+          "label": "5 серия",
+          "kodik": "https://kodikplayer.com/seria/1692221/5552c80b08a3a564299661eb28db271c/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 6,
+          "label": "6 серия",
+          "kodik": "https://kodikplayer.com/seria/1695151/fdd564ee96a9aaa5b8955511fcbdcf4a/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 7,
+          "label": "7 серия",
+          "kodik": "https://kodikplayer.com/seria/1697224/ff52b9f6cfc2e2d9950ed14045c65e58/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 8,
+          "label": "8 серия",
+          "kodik": "https://kodikplayer.com/seria/1701560/818df506d1914e078c24c439e0d73bc6/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 9,
+          "label": "9 серия",
+          "kodik": "https://kodikplayer.com/seria/1701768/081825bf965e5dcc5e10054368db6220/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 10,
+          "label": "10 серия",
+          "kodik": "https://kodikplayer.com/seria/1708876/e951de32beb7a358de2450deff9eda8c/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-79158",
       "title": "Ранма 1/2 (2024, третий сезон)",
@@ -691,89 +781,6 @@
           "label": "8 серия",
           "kodik": "https://kodikplayer.com/seria/1702583/2ca18f6b489016caae1f77c4a02bf603/720p",
           "vk": "https://vk.com/video_ext.php?oid=-26789463&id=456240505&hash=2c23879e707e880ae5&hd=2"
-        }
-      ]
-    },
-    {
-      "id": "serial-79016",
-      "title": "Свадьба светлячков",
-      "orig_title": "Hotaru no Yomeiri",
-      "year": 2026,
-      "poster": "https://shikimori.io/uploads/poster/animes/63293/b1ffeda77b1b4404e25ca9598e223fd7.jpeg",
-      "translation": "Fronda Studio",
-      "status": "released",
-      "status_label": "Вышел",
-      "age_rating": "18+",
-      "genres": [
-        "Исторический",
-        "Романтика"
-      ],
-      "description": "Эпоха Мэйдзи. Хотя юная Сатоко Киригая обладает и богатством, и прекрасной внешностью, это не имеет большого значения, ведь у неё серьёзные проблемы со здоровьем. Понимая, что дни её сочтены, Сатоко лишь жаждет успеть отблагодарить отца за его доброту. А единственный доступный ей способ — это как можно скорее найти достойного жениха, которым отец будет доволен. Симпэй Гото, которого Сатоко встретила в непредвиденных обстоятельствах, не просто далёк от совершенства, он безродный наёмный убийца, не обладающий ничем, кроме животных инстинктов и умения нести смерть. Но только он может помочь Сатоко, оказавшейся в беде. Не видя иного способа заручиться его поддержкой, Сатоко предлагает стать его женой.",
-      "episodes_total": 12,
-      "episodes_count": 9,
-      "episodes": [
-        {
-          "season": 1,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/1678199/7b01404a32ba7b5b2d61d5be435a2b4f/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 2,
-          "label": "2 серия",
-          "kodik": "https://kodikplayer.com/seria/1680750/60d2f6576024ae246e7238e438223d06/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 3,
-          "label": "3 серия",
-          "kodik": "https://kodikplayer.com/seria/1683518/691e4e69ffb91b9754d8e56328158a06/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 4,
-          "label": "4 серия",
-          "kodik": "https://kodikplayer.com/seria/1688170/e1ce02eb3a83255273e71c3344b1ef33/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 5,
-          "label": "5 серия",
-          "kodik": "https://kodikplayer.com/seria/1692221/5552c80b08a3a564299661eb28db271c/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 6,
-          "label": "6 серия",
-          "kodik": "https://kodikplayer.com/seria/1695151/fdd564ee96a9aaa5b8955511fcbdcf4a/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 7,
-          "label": "7 серия",
-          "kodik": "https://kodikplayer.com/seria/1697224/ff52b9f6cfc2e2d9950ed14045c65e58/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 8,
-          "label": "8 серия",
-          "kodik": "https://kodikplayer.com/seria/1701560/818df506d1914e078c24c439e0d73bc6/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 9,
-          "label": "9 серия",
-          "kodik": "https://kodikplayer.com/seria/1701768/081825bf965e5dcc5e10054368db6220/720p",
-          "vk": ""
         }
       ]
     },
