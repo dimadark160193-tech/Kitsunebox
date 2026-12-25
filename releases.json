@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:27:15.155924+03:00",
+  "updated_at": "2026-12-25T08:28:02.086412+03:00",
   "items": [
     {
       "id": "serial-79158",
@@ -784,8 +784,8 @@
       "year": 2026,
       "poster": "https://st.kp.yandex.net/images/film_big/13041489.jpg",
       "translation": "Fronda Studio",
-      "status": "ongoing",
-      "status_label": "Онгоинг",
+      "status": "released",
+      "status_label": "Вышел",
       "age_rating": "18+",
       "genres": [
         "Исэкай",
