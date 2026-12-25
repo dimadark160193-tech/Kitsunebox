@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:03:17.317820+03:00",
+  "updated_at": "2026-12-26T02:45:04.663131+03:00",
   "items": [
     {
       "id": "serial-79016",
@@ -268,8 +268,8 @@
       "year": 2026,
       "poster": "https://st.kp.yandex.net/images/film_big/4294422.jpg",
       "translation": "Fronda Studio",
-      "status": "ongoing",
-      "status_label": "Онгоинг",
+      "status": "released",
+      "status_label": "Вышел",
       "age_rating": "18+",
       "genres": [
         "Драма",
