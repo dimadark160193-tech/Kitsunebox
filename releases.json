@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:52:45.992874+03:00",
+  "updated_at": "2026-12-27T01:28:47.440148+03:00",
   "items": [
     {
       "id": "serial-79363",
@@ -444,17 +444,18 @@
       "title": "С девяти до шести",
       "orig_title": "Nine to Sikseu",
       "year": 2026,
-      "poster": "https://i.mydramalist.com/VBXpEO_4f.jpg",
+      "poster": "https://st.kp.yandex.net/images/film_big/11733091.jpg",
       "translation": "Fronda Studio",
       "status": "ongoing",
       "status_label": "Онгоинг",
       "age_rating": "15+",
       "genres": [
         "комедия",
+        "мелодрама",
         "романтика",
         "драма"
       ],
-      "description": "",
+      "description": "Трудоголичка Кан И-джи работает старшим менеджером в юридическом отделе автоконцерна. Она ни с кем не встречается, так как считает, что любовь и привязанность — это всего лишь гормональные реакции, от которых нет никакого прока. Но внезапно в её жизнь вносят смятение двое мужчин: молодой интерн и новый директор.",
       "episodes_total": 12,
       "episodes_count": 6,
       "episodes": [
@@ -595,8 +596,8 @@
       "year": 2026,
       "poster": "https://shikimori.io/uploads/poster/animes/63053/9443b6fc55e5c159d9bd9dcfcbfa1afb.jpeg",
       "translation": "Fronda Studio",
-      "status": "ongoing",
-      "status_label": "Онгоинг",
+      "status": "released",
+      "status_label": "Вышел",
       "age_rating": "16+",
       "genres": [
         "Детское",
