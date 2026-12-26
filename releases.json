@@ -1,6 +1,113 @@
 {
-  "updated_at": "2026-12-26T11:39:15.964771+03:00",
+  "updated_at": "2026-12-26T12:18:35.148607+03:00",
   "items": [
+    {
+      "id": "serial-79363",
+      "title": "Токийские мстители [ТВ-4]",
+      "orig_title": "Tokyo Revengers: Santen Sensou Hen",
+      "year": 2026,
+      "poster": "https://st.kp.yandex.net/images/film_big/4294422.jpg",
+      "translation": "Fronda Studio",
+      "status": "released",
+      "status_label": "Вышел",
+      "age_rating": "18+",
+      "genres": [
+        "Драма",
+        "Путешествие во времени",
+        "Сёнен",
+        "Хулиганы",
+        "Экшен"
+      ],
+      "description": "26-летний неудачник Такэмити узнаёт, что его бывшая девушка Хината и её младший брат были убиты токийской преступной группировкой Мандзикай. А следующий день парень падает под поезд в метро и внезапно перемещается на 10 лет назад, когда он был в старшей школе и целыми днями зависал со своими крутыми дружками. Такэмити решает изменить будущее, чтобы спасти Хинату — единственный лучик света в его бессмысленной жизни, а для этого ему нужно уничтожить Мандзикай.",
+      "episodes_total": 13,
+      "episodes_count": 12,
+      "episodes": [
+        {
+          "season": 4,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1684555/df68d36700d3e52702a125f4b5ff163d/720p",
+          "vk": ""
+        },
+        {
+          "season": 4,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/1684575/373112c3d59f7e8a41ff036bee1717f0/720p",
+          "vk": ""
+        },
+        {
+          "season": 4,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/1687723/9a88a01311897fcdefb1d545bbd2d6f4/720p",
+          "vk": ""
+        },
+        {
+          "season": 4,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/1690440/a3bdbbccd68f0218fe38f4359c567bdf/720p",
+          "vk": ""
+        },
+        {
+          "season": 4,
+          "episode": 5,
+          "label": "5 серия",
+          "kodik": "https://kodikplayer.com/seria/1690720/581450b06eba0634044e310f2b285bd6/720p",
+          "vk": ""
+        },
+        {
+          "season": 4,
+          "episode": 6,
+          "label": "6 серия",
+          "kodik": "https://kodikplayer.com/seria/1695942/6f6350a1650e13262804c248a5010436/720p",
+          "vk": ""
+        },
+        {
+          "season": 4,
+          "episode": 7,
+          "label": "7 серия",
+          "kodik": "https://kodikplayer.com/seria/1698119/11e0d1ce3584cf759b358a402d481cf0/720p",
+          "vk": ""
+        },
+        {
+          "season": 4,
+          "episode": 8,
+          "label": "8 серия",
+          "kodik": "https://kodikplayer.com/seria/1699604/bdb4fff4d1efc8e36c07039dcd46e828/720p",
+          "vk": ""
+        },
+        {
+          "season": 4,
+          "episode": 9,
+          "label": "9 серия",
+          "kodik": "https://kodikplayer.com/seria/1701887/4ecb5ad9e2ee94d1a2ed21f27165c53e/720p",
+          "vk": ""
+        },
+        {
+          "season": 4,
+          "episode": 10,
+          "label": "10 серия",
+          "kodik": "https://kodikplayer.com/seria/1704625/ddee76b42cd0db0d956a69bcbcdcc25c/720p",
+          "vk": ""
+        },
+        {
+          "season": 4,
+          "episode": 11,
+          "label": "11 серия",
+          "kodik": "https://kodikplayer.com/seria/1707274/9256f78f75380972c7b5451c0f950958/720p",
+          "vk": ""
+        },
+        {
+          "season": 4,
+          "episode": 12,
+          "label": "12 серия",
+          "kodik": "https://kodikplayer.com/seria/1709001/8c0c3cafb4d698990ad5c215c0bdb7bd/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-79016",
       "title": "Свадьба светлячков",
@@ -257,106 +364,6 @@
           "episode": 5,
           "label": "5 серия",
           "kodik": "https://kodikplayer.com/seria/1708027/c20f7228567a3b6c2412d349eecbbf29/720p",
-          "vk": ""
-        }
-      ]
-    },
-    {
-      "id": "serial-79363",
-      "title": "Токийские мстители [ТВ-4]",
-      "orig_title": "Tokyo Revengers: Santen Sensou Hen",
-      "year": 2026,
-      "poster": "https://st.kp.yandex.net/images/film_big/4294422.jpg",
-      "translation": "Fronda Studio",
-      "status": "released",
-      "status_label": "Вышел",
-      "age_rating": "18+",
-      "genres": [
-        "Драма",
-        "Путешествие во времени",
-        "Сёнен",
-        "Хулиганы",
-        "Экшен"
-      ],
-      "description": "26-летний неудачник Такэмити узнаёт, что его бывшая девушка Хината и её младший брат были убиты токийской преступной группировкой Мандзикай. А следующий день парень падает под поезд в метро и внезапно перемещается на 10 лет назад, когда он был в старшей школе и целыми днями зависал со своими крутыми дружками. Такэмити решает изменить будущее, чтобы спасти Хинату — единственный лучик света в его бессмысленной жизни, а для этого ему нужно уничтожить Мандзикай.",
-      "episodes_total": 13,
-      "episodes_count": 11,
-      "episodes": [
-        {
-          "season": 4,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/1684555/df68d36700d3e52702a125f4b5ff163d/720p",
-          "vk": ""
-        },
-        {
-          "season": 4,
-          "episode": 2,
-          "label": "2 серия",
-          "kodik": "https://kodikplayer.com/seria/1684575/373112c3d59f7e8a41ff036bee1717f0/720p",
-          "vk": ""
-        },
-        {
-          "season": 4,
-          "episode": 3,
-          "label": "3 серия",
-          "kodik": "https://kodikplayer.com/seria/1687723/9a88a01311897fcdefb1d545bbd2d6f4/720p",
-          "vk": ""
-        },
-        {
-          "season": 4,
-          "episode": 4,
-          "label": "4 серия",
-          "kodik": "https://kodikplayer.com/seria/1690440/a3bdbbccd68f0218fe38f4359c567bdf/720p",
-          "vk": ""
-        },
-        {
-          "season": 4,
-          "episode": 5,
-          "label": "5 серия",
-          "kodik": "https://kodikplayer.com/seria/1690720/581450b06eba0634044e310f2b285bd6/720p",
-          "vk": ""
-        },
-        {
-          "season": 4,
-          "episode": 6,
-          "label": "6 серия",
-          "kodik": "https://kodikplayer.com/seria/1695942/6f6350a1650e13262804c248a5010436/720p",
-          "vk": ""
-        },
-        {
-          "season": 4,
-          "episode": 7,
-          "label": "7 серия",
-          "kodik": "https://kodikplayer.com/seria/1698119/11e0d1ce3584cf759b358a402d481cf0/720p",
-          "vk": ""
-        },
-        {
-          "season": 4,
-          "episode": 8,
-          "label": "8 серия",
-          "kodik": "https://kodikplayer.com/seria/1699604/bdb4fff4d1efc8e36c07039dcd46e828/720p",
-          "vk": ""
-        },
-        {
-          "season": 4,
-          "episode": 9,
-          "label": "9 серия",
-          "kodik": "https://kodikplayer.com/seria/1701887/4ecb5ad9e2ee94d1a2ed21f27165c53e/720p",
-          "vk": ""
-        },
-        {
-          "season": 4,
-          "episode": 10,
-          "label": "10 серия",
-          "kodik": "https://kodikplayer.com/seria/1704625/ddee76b42cd0db0d956a69bcbcdcc25c/720p",
-          "vk": ""
-        },
-        {
-          "season": 4,
-          "episode": 11,
-          "label": "11 серия",
-          "kodik": "https://kodikplayer.com/seria/1707274/9256f78f75380972c7b5451c0f950958/720p",
           "vk": ""
         }
       ]
