@@ -1,6 +1,176 @@
 {
-  "updated_at": "2026-12-27T23:37:17.451753+03:00",
+  "updated_at": "2026-12-28T00:15:19.559440+03:00",
   "items": [
+    {
+      "id": "serial-76742",
+      "title": "Как обмануть систему",
+      "orig_title": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru",
+      "year": 2026,
+      "poster": "https://st.kp.yandex.net/images/film_big/13041489.jpg",
+      "translation": "Fronda Studio",
+      "status": "released",
+      "status_label": "Вышел",
+      "age_rating": "18+",
+      "genres": [
+        "Исэкай",
+        "Приключения",
+        "Реинкарнация",
+        "Фэнтези",
+        "Экшен"
+      ],
+      "description": "Пройдя через положенный всем пятнадцатилетним ритуал благословения, Эльма Эдван из рода великих мечников перерождается в мире компьютерной игры. Благословение даровало ему любимую игровую профессию — класс тяжёлого рыцаря, который в его мире считается дефектным. Не желая огласки и позора, разочарованный отец изгоняет Эльму и делает наследницей дальнюю родственницу, получившую после ритуала необходимый класс. Оказавшись на улице без денег и поддержки, парень не сдаётся, а начинает заниматься прокачкой. И пусть на первых порах тяжёлый рыцарь довольно бесполезен в бою и проигрывает в характеристиках другим классам, со временем он становится практически непобедимым.",
+      "episodes_total": 26,
+      "episodes_count": 21,
+      "episodes": [
+        {
+          "season": 1,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1639918/d205b6d0bb861a8b63d18580c0f94700/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/1642880/6081d0cce58a723d72a6ead33ed1f800/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/1649238/748b5a7a19168b9833daf70d1cc44ac6/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/1651535/30f381f6f52f34a0c2ca10d69294f501/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 5,
+          "label": "5 серия",
+          "kodik": "https://kodikplayer.com/seria/1652702/0443edc3c8ea91ca1c0916f45250a50c/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 6,
+          "label": "6 серия",
+          "kodik": "https://kodikplayer.com/seria/1656913/be11b414ce252420f478248911658de9/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 7,
+          "label": "7 серия",
+          "kodik": "https://kodikplayer.com/seria/1660179/af01e712d7967d75e9fcf683b2f2295b/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 8,
+          "label": "8 серия",
+          "kodik": "https://kodikplayer.com/seria/1660223/3059df5238972317fc024b1f8ad44f19/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 9,
+          "label": "9 серия",
+          "kodik": "https://kodikplayer.com/seria/1666652/4cd598ba07f7875fa4a88e3167a99248/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 10,
+          "label": "10 серия",
+          "kodik": "https://kodikplayer.com/seria/1669274/0862252dad70660775ecd3509235493e/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 11,
+          "label": "11 серия",
+          "kodik": "https://kodikplayer.com/seria/1673355/04008400785cc973ef6be42436aba34b/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 12,
+          "label": "12 серия",
+          "kodik": "https://kodikplayer.com/seria/1674099/1b01afc105d9dfc167e6b768b6981354/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 13,
+          "label": "13 серия",
+          "kodik": "https://kodikplayer.com/seria/1680373/c306efb7b3d98613bc36176cca14a9e4/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 14,
+          "label": "14 серия",
+          "kodik": "https://kodikplayer.com/seria/1680377/166d2de3767c64ce348155ace57495af/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 15,
+          "label": "15 серия",
+          "kodik": "https://kodikplayer.com/seria/1680378/fa124cb79a5320a5f35ac8ee90e33a8a/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 16,
+          "label": "16 серия",
+          "kodik": "https://kodikplayer.com/seria/1682580/93eea96fa4b5e69b471d98b184c67a1e/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 17,
+          "label": "17 серия",
+          "kodik": "https://kodikplayer.com/seria/1688203/6da9339cedfc1739f9a4ae801c7f452e/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 18,
+          "label": "18 серия",
+          "kodik": "https://kodikplayer.com/seria/1692207/41f49598d9daaa6605dede32600cbc46/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 19,
+          "label": "19 серия",
+          "kodik": "https://kodikplayer.com/seria/1696471/08c9f73f438880f3a8143dfbded18c92/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 20,
+          "label": "20 серия",
+          "kodik": "https://kodikplayer.com/seria/1701470/00dae9cf211f67158d50b23ff69be5ae/720p",
+          "vk": ""
+        },
+        {
+          "season": 1,
+          "episode": 21,
+          "label": "21 серия",
+          "kodik": "https://kodikplayer.com/seria/1709885/05e250d5fd04513d012d328cbc165ee7/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-79016",
       "title": "Свадьба светлячков",
@@ -800,169 +970,6 @@
           "label": "8 серия",
           "kodik": "https://kodikplayer.com/seria/1702583/2ca18f6b489016caae1f77c4a02bf603/720p",
           "vk": "https://vk.com/video_ext.php?oid=-26789463&id=456240505&hash=2c23879e707e880ae5&hd=2"
-        }
-      ]
-    },
-    {
-      "id": "serial-76742",
-      "title": "Как обмануть систему",
-      "orig_title": "Tsuihou Sareta Tensei Juu Kishi wa Game Chishiki de Musou Suru",
-      "year": 2026,
-      "poster": "https://st.kp.yandex.net/images/film_big/13041489.jpg",
-      "translation": "Fronda Studio",
-      "status": "released",
-      "status_label": "Вышел",
-      "age_rating": "18+",
-      "genres": [
-        "Исэкай",
-        "Приключения",
-        "Реинкарнация",
-        "Фэнтези",
-        "Экшен"
-      ],
-      "description": "Пройдя через положенный всем пятнадцатилетним ритуал благословения, Эльма Эдван из рода великих мечников перерождается в мире компьютерной игры. Благословение даровало ему любимую игровую профессию — класс тяжёлого рыцаря, который в его мире считается дефектным. Не желая огласки и позора, разочарованный отец изгоняет Эльму и делает наследницей дальнюю родственницу, получившую после ритуала необходимый класс. Оказавшись на улице без денег и поддержки, парень не сдаётся, а начинает заниматься прокачкой. И пусть на первых порах тяжёлый рыцарь довольно бесполезен в бою и проигрывает в характеристиках другим классам, со временем он становится практически непобедимым.",
-      "episodes_total": 26,
-      "episodes_count": 20,
-      "episodes": [
-        {
-          "season": 1,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/1639918/d205b6d0bb861a8b63d18580c0f94700/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 2,
-          "label": "2 серия",
-          "kodik": "https://kodikplayer.com/seria/1642880/6081d0cce58a723d72a6ead33ed1f800/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 3,
-          "label": "3 серия",
-          "kodik": "https://kodikplayer.com/seria/1649238/748b5a7a19168b9833daf70d1cc44ac6/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 4,
-          "label": "4 серия",
-          "kodik": "https://kodikplayer.com/seria/1651535/30f381f6f52f34a0c2ca10d69294f501/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 5,
-          "label": "5 серия",
-          "kodik": "https://kodikplayer.com/seria/1652702/0443edc3c8ea91ca1c0916f45250a50c/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 6,
-          "label": "6 серия",
-          "kodik": "https://kodikplayer.com/seria/1656913/be11b414ce252420f478248911658de9/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 7,
-          "label": "7 серия",
-          "kodik": "https://kodikplayer.com/seria/1660179/af01e712d7967d75e9fcf683b2f2295b/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 8,
-          "label": "8 серия",
-          "kodik": "https://kodikplayer.com/seria/1660223/3059df5238972317fc024b1f8ad44f19/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 9,
-          "label": "9 серия",
-          "kodik": "https://kodikplayer.com/seria/1666652/4cd598ba07f7875fa4a88e3167a99248/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 10,
-          "label": "10 серия",
-          "kodik": "https://kodikplayer.com/seria/1669274/0862252dad70660775ecd3509235493e/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 11,
-          "label": "11 серия",
-          "kodik": "https://kodikplayer.com/seria/1673355/04008400785cc973ef6be42436aba34b/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 12,
-          "label": "12 серия",
-          "kodik": "https://kodikplayer.com/seria/1674099/1b01afc105d9dfc167e6b768b6981354/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 13,
-          "label": "13 серия",
-          "kodik": "https://kodikplayer.com/seria/1680373/c306efb7b3d98613bc36176cca14a9e4/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 14,
-          "label": "14 серия",
-          "kodik": "https://kodikplayer.com/seria/1680377/166d2de3767c64ce348155ace57495af/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 15,
-          "label": "15 серия",
-          "kodik": "https://kodikplayer.com/seria/1680378/fa124cb79a5320a5f35ac8ee90e33a8a/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 16,
-          "label": "16 серия",
-          "kodik": "https://kodikplayer.com/seria/1682580/93eea96fa4b5e69b471d98b184c67a1e/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 17,
-          "label": "17 серия",
-          "kodik": "https://kodikplayer.com/seria/1688203/6da9339cedfc1739f9a4ae801c7f452e/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 18,
-          "label": "18 серия",
-          "kodik": "https://kodikplayer.com/seria/1692207/41f49598d9daaa6605dede32600cbc46/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 19,
-          "label": "19 серия",
-          "kodik": "https://kodikplayer.com/seria/1696471/08c9f73f438880f3a8143dfbded18c92/720p",
-          "vk": ""
-        },
-        {
-          "season": 1,
-          "episode": 20,
-          "label": "20 серия",
-          "kodik": "https://kodikplayer.com/seria/1701470/00dae9cf211f67158d50b23ff69be5ae/720p",
-          "vk": ""
         }
       ]
     },
