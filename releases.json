@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:07:16.755967+03:00",
+  "updated_at": "2026-12-27T11:55:52.939422+03:00",
   "items": [
     {
       "id": "serial-79016",
@@ -326,7 +326,7 @@
       "title": "Священная драгоценность",
       "orig_title": "Sinui Guseul",
       "year": 2026,
-      "poster": "https://i.mydramalist.com/nKxdK4_4f.jpg",
+      "poster": "https://st.kp.yandex.net/images/film_big/7186756.jpg",
       "translation": "Fronda Studio",
       "status": "ongoing",
       "status_label": "Онгоинг",
@@ -334,10 +334,11 @@
       "genres": [
         "боевик",
         "история",
+        "мелодрама",
         "романтика",
         "драма"
       ],
-      "description": "",
+      "description": "1258 год, монгольское нашествие на Корё. Отряд лучших воинов отправляется защищать национальное сокровище.",
       "episodes_total": 14,
       "episodes_count": 5,
       "episodes": [
