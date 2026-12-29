@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-29T07:59:43.365349+03:00",
+  "updated_at": "2026-12-29T09:26:30.240682+03:00",
   "items": [
+    {
+      "id": "movie-120848",
+      "title": "Универ с привидениями 4",
+      "orig_title": "Term 4",
+      "year": 2026,
+      "poster": "https://i.mydramalist.com/yWxzJ1_4f.jpg",
+      "translation": "Fronda Studio",
+      "status": "released",
+      "status_label": "Вышел",
+      "age_rating": "15+",
+      "genres": [
+        "ужасы",
+        "молодость",
+        "сверхъестественное"
+      ],
+      "description": "",
+      "episodes_total": 0,
+      "episodes_count": 1,
+      "episodes": [
+        {
+          "season": 1,
+          "episode": 1,
+          "label": "Смотреть",
+          "kodik": "https://kodikplayer.com/video/120848/18ef19bb2745963353c6b0fc6a4c214d/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-76742",
       "title": "Как обмануть систему",
