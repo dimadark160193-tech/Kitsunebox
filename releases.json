@@ -1,6 +1,106 @@
 {
-  "updated_at": "2026-12-30T01:49:06.564861+03:00",
+  "updated_at": "2026-12-30T02:30:24.012796+03:00",
   "items": [
+    {
+      "id": "serial-77388",
+      "title": "Компания Маги-Люмьер [ТВ-2]",
+      "orig_title": "Kabushikigaisha Magilumiere 2",
+      "year": 2026,
+      "poster": "https://shikimori.io/uploads/poster/animes/60552/16bb70a999e7f6dad3ded28d1eadbae4.jpeg",
+      "translation": "Fronda Studio",
+      "status": "released",
+      "status_label": "Вышел",
+      "age_rating": "16+",
+      "genres": [
+        "Взрослые персонажи",
+        "Махо-сёдзё",
+        "Работа",
+        "Сёнен",
+        "Экшен"
+      ],
+      "description": "Второй сезон «Компании «Маги-Люмьер».",
+      "episodes_total": 12,
+      "episodes_count": 11,
+      "episodes": [
+        {
+          "season": 2,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1648082/69a1cc300fe2604b68125527d518392b/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/1648083/2947e9c3de50e00e78211fb6ad8bc9a8/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/1648084/e23c0c868df5a44128a51a85c1251ec2/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/1652013/2a29046e9218a8a2ad6a768b43f7f40e/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 5,
+          "label": "5 серия",
+          "kodik": "https://kodikplayer.com/seria/1654377/5c8763f60ec729f9dd91d3ae0190d078/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 6,
+          "label": "6 серия",
+          "kodik": "https://kodikplayer.com/seria/1658748/cb3b8734ad167643cdafe9c7a830da1a/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 7,
+          "label": "7 серия",
+          "kodik": "https://kodikplayer.com/seria/1659615/baf1bab050bc34196784093c3b7a0f88/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 8,
+          "label": "8 серия",
+          "kodik": "https://kodikplayer.com/seria/1663494/65b96f356f220b646f5e44d5e8fe4b51/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 9,
+          "label": "9 серия",
+          "kodik": "https://kodikplayer.com/seria/1668850/a552a35f03370c9c8726f348bcf00682/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 10,
+          "label": "10 серия",
+          "kodik": "https://kodikplayer.com/seria/1710760/02d4c274b7f1ca6758532a7bf1275a10/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 11,
+          "label": "11 серия",
+          "kodik": "https://kodikplayer.com/seria/1710761/7932af0a77be787e17cc247f20858032/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-79001",
       "title": "Игра в похищение",
@@ -2562,92 +2662,6 @@
           "episode": 10,
           "label": "10 серия",
           "kodik": "https://kodikplayer.com/seria/1670172/292e896b5cb5129ed135e19f6979edc1/720p",
-          "vk": ""
-        }
-      ]
-    },
-    {
-      "id": "serial-77388",
-      "title": "Компания Маги-Люмьер [ТВ-2]",
-      "orig_title": "Kabushikigaisha Magilumiere 2",
-      "year": 2026,
-      "poster": "https://shikimori.io/uploads/poster/animes/60552/16bb70a999e7f6dad3ded28d1eadbae4.jpeg",
-      "translation": "Fronda Studio",
-      "status": "released",
-      "status_label": "Вышел",
-      "age_rating": "16+",
-      "genres": [
-        "Взрослые персонажи",
-        "Махо-сёдзё",
-        "Работа",
-        "Сёнен",
-        "Экшен"
-      ],
-      "description": "Второй сезон «Компании «Маги-Люмьер».",
-      "episodes_total": 12,
-      "episodes_count": 9,
-      "episodes": [
-        {
-          "season": 2,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/1648082/69a1cc300fe2604b68125527d518392b/720p",
-          "vk": ""
-        },
-        {
-          "season": 2,
-          "episode": 2,
-          "label": "2 серия",
-          "kodik": "https://kodikplayer.com/seria/1648083/2947e9c3de50e00e78211fb6ad8bc9a8/720p",
-          "vk": ""
-        },
-        {
-          "season": 2,
-          "episode": 3,
-          "label": "3 серия",
-          "kodik": "https://kodikplayer.com/seria/1648084/e23c0c868df5a44128a51a85c1251ec2/720p",
-          "vk": ""
-        },
-        {
-          "season": 2,
-          "episode": 4,
-          "label": "4 серия",
-          "kodik": "https://kodikplayer.com/seria/1652013/2a29046e9218a8a2ad6a768b43f7f40e/720p",
-          "vk": ""
-        },
-        {
-          "season": 2,
-          "episode": 5,
-          "label": "5 серия",
-          "kodik": "https://kodikplayer.com/seria/1654377/5c8763f60ec729f9dd91d3ae0190d078/720p",
-          "vk": ""
-        },
-        {
-          "season": 2,
-          "episode": 6,
-          "label": "6 серия",
-          "kodik": "https://kodikplayer.com/seria/1658748/cb3b8734ad167643cdafe9c7a830da1a/720p",
-          "vk": ""
-        },
-        {
-          "season": 2,
-          "episode": 7,
-          "label": "7 серия",
-          "kodik": "https://kodikplayer.com/seria/1659615/baf1bab050bc34196784093c3b7a0f88/720p",
-          "vk": ""
-        },
-        {
-          "season": 2,
-          "episode": 8,
-          "label": "8 серия",
-          "kodik": "https://kodikplayer.com/seria/1663494/65b96f356f220b646f5e44d5e8fe4b51/720p",
-          "vk": ""
-        },
-        {
-          "season": 2,
-          "episode": 9,
-          "label": "9 серия",
-          "kodik": "https://kodikplayer.com/seria/1668850/a552a35f03370c9c8726f348bcf00682/720p",
           "vk": ""
         }
       ]
