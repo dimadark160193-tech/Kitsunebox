@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:43:42.149812+03:00",
+  "updated_at": "2026-12-31T00:24:36.000707+03:00",
   "items": [
     {
       "id": "serial-79000",
@@ -17,7 +17,7 @@
       ],
       "description": "Второй сезон Кизу дараке Сэйдзе йори Хоуфуку в комете.",
       "episodes_total": 12,
-      "episodes_count": 3,
+      "episodes_count": 4,
       "episodes": [
         {
           "season": 2,
@@ -38,6 +38,13 @@
           "episode": 3,
           "label": "3 серия",
           "kodik": "https://kodikplayer.com/seria/1710769/6e098f66251b5424f6183f0bd6279380/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 4,
+          "label": "4 серия",
+          "kodik": "https://kodikplayer.com/seria/1711012/8e3d1c16206976c05ac95e718629a6c2/720p",
           "vk": ""
         }
       ]
