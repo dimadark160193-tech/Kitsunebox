@@ -1,6 +1,47 @@
 {
-  "updated_at": "2026-12-30T10:52:12.757051+03:00",
+  "updated_at": "2026-12-30T11:50:04.465283+03:00",
   "items": [
+    {
+      "id": "serial-79000",
+      "title": "Возмездие раненой святой 2",
+      "orig_title": "Kizu Darake Seijo yori Houfuku o Komete Season 2",
+      "year": 2026,
+      "poster": "https://shikimori.io/uploads/poster/animes/64180/4c6d3d019cdadd4f1b945ec0371f33f5.jpeg",
+      "translation": "Fronda Studio",
+      "status": "released",
+      "status_label": "Вышел",
+      "age_rating": "16+",
+      "genres": [
+        "Романтика",
+        "Фэнтези"
+      ],
+      "description": "Второй сезон Кизу дараке Сэйдзе йори Хоуфуку в комете.",
+      "episodes_total": 12,
+      "episodes_count": 3,
+      "episodes": [
+        {
+          "season": 2,
+          "episode": 1,
+          "label": "1 серия",
+          "kodik": "https://kodikplayer.com/seria/1678092/44f90d58c64084d9ceb002390a2b9c2c/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 2,
+          "label": "2 серия",
+          "kodik": "https://kodikplayer.com/seria/1710766/45b94834b1fc7ddd2af870e36a8a5f4e/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 3,
+          "label": "3 серия",
+          "kodik": "https://kodikplayer.com/seria/1710769/6e098f66251b5424f6183f0bd6279380/720p",
+          "vk": ""
+        }
+      ]
+    },
     {
       "id": "serial-77388",
       "title": "Компания Маги-Люмьер [ТВ-2]",
@@ -2001,33 +2042,6 @@
           "episode": 11,
           "label": "11 серия",
           "kodik": "https://kodikplayer.com/seria/1680694/64498bedacad49938dad3ec2b1c3649f/720p",
-          "vk": ""
-        }
-      ]
-    },
-    {
-      "id": "serial-79000",
-      "title": "Возмездие раненой святой 2",
-      "orig_title": "Kizu Darake Seijo yori Houfuku o Komete Season 2",
-      "year": 2026,
-      "poster": "https://shikimori.io/uploads/poster/animes/64180/4c6d3d019cdadd4f1b945ec0371f33f5.jpeg",
-      "translation": "Fronda Studio",
-      "status": "released",
-      "status_label": "Вышел",
-      "age_rating": "16+",
-      "genres": [
-        "Романтика",
-        "Фэнтези"
-      ],
-      "description": "Второй сезон Кизу дараке Сэйдзе йори Хоуфуку в комете.",
-      "episodes_total": 12,
-      "episodes_count": 1,
-      "episodes": [
-        {
-          "season": 2,
-          "episode": 1,
-          "label": "1 серия",
-          "kodik": "https://kodikplayer.com/seria/1678092/44f90d58c64084d9ceb002390a2b9c2c/720p",
           "vk": ""
         }
       ]
