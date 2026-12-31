@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:28:34.666911+03:00",
+  "updated_at": "2026-12-31T16:35:57.447362+03:00",
   "items": [
     {
       "id": "serial-79000",
@@ -17,7 +17,7 @@
       ],
       "description": "Второй сезон Кизу дараке Сэйдзе йори Хоуфуку в комете.",
       "episodes_total": 12,
-      "episodes_count": 4,
+      "episodes_count": 5,
       "episodes": [
         {
           "season": 2,
@@ -45,6 +45,13 @@
           "episode": 4,
           "label": "4 серия",
           "kodik": "https://kodikplayer.com/seria/1711012/8e3d1c16206976c05ac95e718629a6c2/720p",
+          "vk": ""
+        },
+        {
+          "season": 2,
+          "episode": 5,
+          "label": "5 серия",
+          "kodik": "https://kodikplayer.com/seria/1711230/37701939786745338478cfbda856689c/720p",
           "vk": ""
         }
       ]
@@ -2136,7 +2143,7 @@
       "title": "Цугаи загробного мира",
       "orig_title": "Yomi no Tsugai",
       "year": 2026,
-      "poster": "https://shikimori.io/uploads/poster/animes/62001/fa3ddb87c89a4a19fc18b9e457767968.jpeg",
+      "poster": "https://img.shikiimg.com/uploads/poster/animes/62001/fa3ddb87c89a4a19fc18b9e457767968.jpeg",
       "translation": "Fronda Studio",
       "status": "released",
       "status_label": "Вышел",
